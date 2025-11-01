@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34414.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G_cabinetMedical", "G_cabinetMedical.csproj", "{7DFFEA69-223F-4601-B3D3-ED7DEE737A95}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7DFFEA69-223F-4601-B3D3-ED7DEE737A95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DFFEA69-223F-4601-B3D3-ED7DEE737A95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DFFEA69-223F-4601-B3D3-ED7DEE737A95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DFFEA69-223F-4601-B3D3-ED7DEE737A95}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D350D25D-ABC3-4662-9A31-DEBF8AAAD35F}
+	EndGlobalSection
+EndGlobal
